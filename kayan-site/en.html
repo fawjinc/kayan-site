@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kayan Al-Maher Agri | Fertilizers, Seeds &amp; Center-Pivot Pump Motors in Saudi Arabia</title>
+  <meta name="description" content="Kayan Al-Maher Agri — your trusted supplier of SABIC fertilizers (Urea &amp; DAP), liquid and suspension formulations, seasonal forage seeds, and vertical pump motors from 75 to 800 HP." />
+  <link rel="alternate" hreflang="ar" href="index.html" />
+  <link rel="alternate" hreflang="en" href="en.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #12B577;
+      --primary-dark: #0e9662;
+      --primary-tint: rgba(18, 181, 119, 0.08);
+      --primary-tint-strong: rgba(18, 181, 119, 0.15);
+      --dark: #0C1C17;
+      --dark-soft: #142a23;
+      --text-body: #3c4d47;
+      --text-muted: #64756f;
+      --bg-white: #FFFFFF;
+      --bg-alt: #F3F5F4;
+      --border-light: rgba(12, 28, 23, 0.09);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 9999px;
+      --section-gap: 120px;
+      --header-h: 78px;
+      --container-max: 1220px;
+      --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--dark);
+      background-color: var(--bg-white);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    [lang="ar"] { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+
+    body { overflow-x: hidden; background-color: var(--bg-white); }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; border: none; background: none; cursor: pointer; color: inherit; }
+
+    .container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 20px; }
+    .section { padding: var(--section-gap) 0; }
+    .section--alt { background-color: var(--bg-alt); }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      color: var(--primary); font-size: 0.85rem; font-weight: 700;
+      margin-bottom: 14px; letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .eyebrow__line {
+      width: 32px; height: 2.5px; border-radius: 99px;
+      background-color: var(--primary); display: inline-block; flex-shrink: 0;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4.2vw, 3.25rem); font-weight: 700; line-height: 1.15;
+      color: var(--dark); letter-spacing: -0.025em; margin-bottom: 18px;
+    }
+    .section-title .accent { color: var(--primary); }
+    .section-lead { font-size: 1.05rem; color: var(--text-body); max-width: 640px; }
+    .section-header-center {
+      text-align: center; display: flex; flex-direction: column;
+      align-items: center; margin-bottom: 56px;
+    }
+
+    .btn-pill {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background-color: var(--primary); color: #ffffff; font-weight: 700; font-size: 1rem;
+      padding: 15px 32px; border-radius: var(--radius-pill);
+      transition: transform 0.25s var(--ease-out), background-color 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 12px 26px -8px rgba(18, 181, 119, 0.45);
+    }
+    .btn-pill:hover {
+      background-color: var(--primary-dark); transform: translateY(-2px);
+      box-shadow: 0 16px 32px -8px rgba(18, 181, 119, 0.55);
+    }
+    .btn-pill:active { transform: translateY(0); }
+    .btn-pill--ghost {
+      background-color: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: none; backdrop-filter: blur(8px);
+    }
+    .btn-pill--ghost:hover { background-color: rgba(255, 255, 255, 0.22); box-shadow: none; }
+
+    .site-header {
+      position: fixed; top: 0; left: 0; right: 0; width: 100%;
+      height: var(--header-h); z-index: 50;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-top: 2.5px solid var(--primary);
+      border-bottom: 1px solid var(--border-light);
+      transition: box-shadow 0.25s ease;
+    }
+    .site-header.has-shadow { box-shadow: 0 10px 30px -12px rgba(12, 28, 23, 0.08); }
+    .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+
+    .brand-logo { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
+    .brand-logo__mark { width: 40px; height: 40px; flex-shrink: 0; }
+    .brand-logo__name { font-size: 1.15rem; font-weight: 700; color: var(--dark); letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-logo__tag { font-size: 0.72rem; font-weight: 700; color: var(--primary); display: block; margin-top: 2px; letter-spacing: 0.02em; }
+
+    .header-nav { display: none; align-items: center; gap: 6px; }
+    .header-nav a {
+      padding: 8px 15px; border-radius: var(--radius-pill); font-size: 0.94rem;
+      font-weight: 600; color: var(--dark); transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .header-nav a:hover { background-color: var(--primary-tint); color: var(--primary); }
+
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+
+    .account-link {
+      display: none; align-items: center; gap: 7px; padding: 9px 18px;
+      border-radius: var(--radius-pill); font-size: 0.9rem; font-weight: 700;
+      background-color: var(--primary-tint); color: var(--dark);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .account-link:hover { background-color: var(--primary); color: #ffffff; }
+
+    .lang-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      height: 38px; padding: 0 13px; border-radius: var(--radius-pill);
+      border: 1px solid var(--border-light); font-size: 0.9rem; font-weight: 700;
+      color: var(--dark); background: #ffffff; transition: border-color 0.2s ease, color 0.2s ease;
+    }
+    .lang-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+    .mobile-menu-btn {
+      width: 40px; height: 40px; border-radius: 12px; background: var(--primary-tint);
+      color: var(--dark); display: inline-flex; align-items: center; justify-content: center;
+    }
+
+    .mobile-menu-panel {
+      position: fixed; top: var(--header-h); left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.97); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-light); padding: 20px;
+      display: flex; flex-direction: column; gap: 10px; z-index: 49;
+      opacity: 0; visibility: hidden; transform: translateY(-10px);
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    }
+    .mobile-menu-panel.is-open { opacity: 1; visibility: visible; transform: translateY(0); }
+    .mobile-menu-panel a { padding: 12px 16px; border-radius: 14px; font-weight: 700; font-size: 1rem; color: var(--dark); }
+    .mobile-menu-panel a:hover { background-color: var(--primary-tint); color: var(--primary); }
+
+    @media (min-width: 960px) {
+      .header-nav { display: flex; }
+      .account-link { display: inline-flex; }
+      .mobile-menu-btn { display: none; }
+    }
+
+    .track { position: relative; height: calc(100vh + 600px); width: 100%; }
+
+    .hero {
+      position: sticky; top: 0; height: 100vh; width: 100%; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      background-color: var(--dark);
+      clip-path: inset(0px round 0px); will-change: clip-path;
+    }
+    .hero__bg {
+      position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px);
+      object-fit: cover; filter: blur(2px) saturate(1.15); transform: scale(1.03); z-index: 0;
+    }
+    .hero__overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(225deg, rgba(12, 28, 23, 0.90) 0%, rgba(12, 28, 23, 0.75) 55%, rgba(18, 181, 119, 0.34) 100%);
+      z-index: 1;
+    }
+    .hero__content {
+      position: relative; z-index: 2; text-align: center; max-width: 880px;
+      padding: calc(var(--header-h) + 12px) 24px 88px;
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .hero__eyebrow {
+      display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px;
+      border-radius: var(--radius-pill); background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18); color: #ffffff;
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 22px;
+    }
+    .hero__eyebrow-dot {
+      width: 8px; height: 8px; border-radius: 50%; background-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(18, 181, 119, 0.28);
+    }
+    .hero__title {
+      font-size: clamp(2.2rem, 5vw, 3.55rem); font-weight: 700; line-height: 1.1;
+      letter-spacing: -0.03em; margin-bottom: 20px;
+    }
+    .hero__title-line1 { display: block; color: #ffffff; }
+    .hero__title-line2 { display: block; color: var(--primary); }
+    .hero__desc {
+      font-size: clamp(1rem, 1.55vw, 1.16rem); color: rgba(255, 255, 255, 0.86);
+      max-width: 640px; margin-bottom: 32px; line-height: 1.6;
+    }
+    .hero__cta-group { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(18px); filter: blur(6px); }
+      to { opacity: 1; transform: none; filter: none; }
+    }
+    .rise-item { opacity: 0; animation: rise 0.85s var(--ease-out) forwards; }
+    .rise-d1 { animation-delay: 0.10s; }
+    .rise-d2 { animation-delay: 0.25s; }
+    .rise-d3 { animation-delay: 0.40s; }
+    .rise-d4 { animation-delay: 0.55s; }
+    .rise-d5 { animation-delay: 0.70s; }
+
+    .hero__offer-bar {
+      position: absolute; bottom: 0; left: 0; right: 0; z-index: 2;
+      background: rgba(12, 28, 23, 0.62);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 24px; text-align: center;
+      color: rgba(255, 255, 255, 0.92); font-size: 0.9rem; font-weight: 500;
+    }
+    .hero__offer-bar strong { color: var(--primary); font-weight: 700; }
+
+    .social-proof { padding: 96px 0 80px; border-bottom: 1px solid var(--border-light); overflow: hidden; }
+    .social-proof__title {
+      text-align: center; font-size: clamp(1.65rem, 3.2vw, 2.5rem); font-weight: 700;
+      color: var(--dark); max-width: 780px; margin: 0 auto 48px; line-height: 1.25; letter-spacing: -0.02em;
+    }
+    .social-proof__title .accent { color: var(--primary); }
+
+    .marquee-wrapper {
+      position: relative; width: 100%; overflow: hidden; padding: 12px 0;
+      mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    }
+    /* padding-inline-end = gap so that 50% of the track equals exactly one copy (seamless loop) */
+    .marquee-track {
+      display: flex; width: max-content; gap: 28px; padding-inline-end: 28px;
+      animation: marquee-scroll 34s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .client-badge {
+      display: inline-flex; align-items: center; gap: 12px; padding: 14px 26px;
+      border-radius: var(--radius-md); background-color: var(--bg-alt);
+      border: 1px solid transparent; color: #6b7b75; filter: grayscale(100%); opacity: 0.82;
+      transition: filter 0.25s ease, opacity 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+      white-space: nowrap;
+    }
+    .client-badge:hover {
+      filter: grayscale(0%); opacity: 1; border-color: rgba(18, 181, 119, 0.35);
+      color: var(--dark); transform: translateY(-2px);
+    }
+    .client-badge svg { width: 28px; height: 28px; color: var(--primary); flex-shrink: 0; }
+    .client-badge span { font-weight: 700; font-size: 1rem; }
+
+    .products-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 900px) { .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .product-card {
+      background-color: var(--bg-white); border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg); padding: 20px; display: flex; flex-direction: column;
+      transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), border-color 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px); border-color: rgba(18, 181, 119, 0.4);
+      box-shadow: 0 24px 48px -16px rgba(12, 28, 23, 0.1);
+    }
+    .product-card__visual {
+      height: 210px; border-radius: 18px; background-color: var(--primary-tint);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 24px; padding: 20px; position: relative; overflow: hidden;
+    }
+    .product-card__visual svg { width: 100%; max-width: 220px; height: auto; transition: transform 0.35s var(--ease-out); }
+    .product-card:hover .product-card__visual svg { transform: scale(1.05); }
+    .product-card__body { padding: 0 8px 8px; display: flex; flex-direction: column; flex: 1; }
+    .product-card__title { font-size: 1.3rem; font-weight: 700; color: var(--dark); margin-bottom: 10px; letter-spacing: -0.01em; }
+    .product-card__desc { font-size: 0.98rem; color: var(--text-body); margin-bottom: 24px; flex: 1; }
+    .discover-link {
+      display: inline-flex; align-items: center; gap: 8px; font-weight: 700;
+      font-size: 0.98rem; color: var(--primary); transition: gap 0.2s ease;
+    }
+    .discover-link:hover { gap: 13px; }
+
+    .features-layout { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+    @media (min-width: 960px) { .features-layout { grid-template-columns: 1.05fr 0.95fr; gap: 56px; } }
+
+    .accordion-list { display: flex; flex-direction: column; gap: 14px; }
+    .accordion-item {
+      border-radius: var(--radius-lg); border: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+      transition: background-color 0.25s ease, border-color 0.25s ease; overflow: hidden;
+    }
+    .accordion-item.is-active { background-color: var(--primary-tint); border-color: rgba(18, 181, 119, 0.35); }
+    .accordion-trigger {
+      width: 100%; padding: 22px 24px; display: flex; align-items: center;
+      justify-content: space-between; gap: 16px; text-align: start;
+      font-size: 1.1rem; font-weight: 700; color: var(--dark);
+    }
+    .accordion-icon {
+      width: 34px; height: 34px; border-radius: 50%; background-color: var(--bg-alt);
+      color: var(--dark); display: inline-flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; font-weight: 500; line-height: 1; flex-shrink: 0;
+      transition: transform 0.3s var(--ease-out), background-color 0.25s ease, color 0.25s ease;
+    }
+    .accordion-item.is-active .accordion-icon { background-color: var(--primary); color: #ffffff; transform: rotate(45deg); }
+    .accordion-panel { max-height: 0; overflow: hidden; transition: max-height 0.35s var(--ease-out); }
+    .accordion-item.is-active .accordion-panel { max-height: 190px; }
+    .accordion-panel__inner { padding: 0 24px 22px; color: var(--text-body); font-size: 0.96rem; }
+
+    .features-visual {
+      position: relative; height: 380px; border-radius: var(--radius-lg); overflow: hidden;
+      background-color: var(--dark); box-shadow: 0 24px 54px -18px rgba(12, 28, 23, 0.22);
+    }
+    @media (min-width: 960px) { .features-visual { height: 490px; } }
+
+    .feature-slide {
+      position: absolute; inset: 0; opacity: 0;
+      transition: opacity 0.55s ease, transform 0.7s var(--ease-out);
+      transform: scale(1.03); pointer-events: none;
+    }
+    .feature-slide.is-active { opacity: 1; transform: scale(1); pointer-events: auto; }
+    .feature-slide img { width: 100%; height: 100%; object-fit: cover; }
+    .feature-slide__caption {
+      position: absolute; bottom: 20px; right: 20px; left: 20px;
+      background: rgba(12, 28, 23, 0.82);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      color: #ffffff; padding: 16px 20px; border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .feature-slide__badge {
+      background: var(--primary); color: #ffffff; font-size: 0.78rem; font-weight: 700;
+      padding: 5px 12px; border-radius: var(--radius-pill); white-space: nowrap;
+    }
+
+    .addons-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 900px) { .addons-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .addon-card {
+      border-radius: var(--radius-lg); padding: 36px 30px; display: flex; flex-direction: column;
+      justify-content: space-between; min-height: 340px; transition: transform 0.3s var(--ease-out);
+    }
+    .addon-card:hover { transform: translateY(-6px); }
+    .addon-card--dark { background-color: var(--dark); color: #ffffff; }
+    .addon-card--dark .addon-card__num { color: var(--primary); }
+    .addon-card--dark .addon-card__desc { color: rgba(255, 255, 255, 0.78); }
+    .addon-card--dark .addon-card__link { color: var(--primary); }
+    .addon-card--primary { background-color: var(--primary); color: #ffffff; }
+    .addon-card--primary .addon-card__num { color: rgba(12, 28, 23, 0.45); }
+    .addon-card--primary .addon-card__desc { color: rgba(255, 255, 255, 0.92); }
+    .addon-card--primary .addon-card__link { color: #ffffff; }
+    .addon-card--white { background-color: var(--bg-white); color: var(--dark); border: 1px solid var(--border-light); }
+    .addon-card--white .addon-card__num { color: var(--primary); }
+    .addon-card--white .addon-card__desc { color: var(--text-body); }
+    .addon-card--white .addon-card__link { color: var(--primary); }
+    .addon-card__num { font-size: 2.5rem; font-weight: 700; line-height: 1; margin-bottom: 28px; letter-spacing: -0.03em; }
+    .addon-card__title { font-size: 1.4rem; font-weight: 700; line-height: 1.25; margin-bottom: 14px; letter-spacing: -0.01em; }
+    .addon-card__desc { font-size: 0.98rem; margin-bottom: 28px; }
+    .addon-card__link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.96rem; margin-top: auto; }
+
+    .stats-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 840px) { .stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .stat-card {
+      border-radius: var(--radius-lg); border: 1px solid var(--border-light);
+      background-color: var(--bg-white); padding: 40px 32px; text-align: center;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+    .stat-card:hover { border-color: rgba(18, 181, 119, 0.45); transform: translateY(-4px); }
+    .stat-card__number {
+      font-size: clamp(2.8rem, 5vw, 4rem); font-weight: 700; color: var(--primary);
+      line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 12px;
+      display: inline-block; font-variant-numeric: tabular-nums;
+    }
+    .stat-card__label { font-size: 1.08rem; font-weight: 700; color: var(--dark); margin-bottom: 6px; }
+    .stat-card__sub { font-size: 0.92rem; color: var(--text-muted); }
+
+    .expanding-panels {
+      display: flex; flex-direction: column; gap: 8px; height: 680px;
+      border-radius: var(--radius-lg); overflow: hidden;
+    }
+    @media (min-width: 900px) { .expanding-panels { flex-direction: row; gap: 4px; height: 520px; } }
+
+    .sector-panel {
+      position: relative; flex: 1; overflow: hidden; cursor: pointer;
+      transition: flex-grow 0.6s var(--ease-out);
+      display: flex; align-items: flex-end; padding: 24px; background-color: var(--dark);
+    }
+    .sector-panel.is-active { flex-grow: 3; }
+    .sector-panel.is-neighbor { flex-grow: 1.2; }
+    .sector-panel__img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.7s var(--ease-out), filter 0.5s ease; filter: brightness(0.74);
+    }
+    .sector-panel.is-active .sector-panel__img { transform: scale(1.04); filter: brightness(0.88); }
+    .sector-panel__gradient {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(12, 28, 23, 0.94) 0%, rgba(12, 28, 23, 0.38) 55%, transparent 100%);
+      z-index: 1;
+    }
+    .sector-panel__info { position: relative; z-index: 2; color: #ffffff; width: 100%; }
+    .sector-panel__tag {
+      display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--primary);
+      background: rgba(12, 28, 23, 0.78); border: 1px solid rgba(18, 181, 119, 0.4);
+      padding: 4px 10px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .sector-panel__title { font-size: 1.2rem; font-weight: 700; color: #ffffff; line-height: 1.25; }
+    .sector-panel.is-active .sector-panel__title { font-size: 1.5rem; margin-bottom: 8px; }
+    .sector-panel__desc {
+      font-size: 0.94rem; color: rgba(255, 255, 255, 0.86); max-width: 440px;
+      opacity: 0; max-height: 0; overflow: hidden; transform: translateY(8px);
+      transition: opacity 0.35s ease 0.12s, transform 0.35s ease 0.12s, max-height 0.4s ease;
+    }
+    .sector-panel.is-active .sector-panel__desc { opacity: 1; max-height: 100px; transform: translateY(0); }
+
+    .final-cta-box {
+      position: relative; border-radius: var(--radius-lg);
+      background: radial-gradient(circle at 85% 20%, rgba(18, 181, 119, 0.28) 0%, transparent 45%),
+                  linear-gradient(225deg, #0C1C17 0%, #102b22 100%);
+      color: #ffffff; padding: 48px 28px; overflow: hidden;
+      display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center;
+    }
+    @media (min-width: 960px) { .final-cta-box { grid-template-columns: 1.05fr 0.95fr; padding: 68px 64px; } }
+    .final-cta__title { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; line-height: 1.15; color: #ffffff; margin-bottom: 16px; letter-spacing: -0.025em; }
+    .final-cta__title .accent { color: var(--primary); }
+    .final-cta__desc { font-size: 1.05rem; color: rgba(255, 255, 255, 0.82); max-width: 490px; margin-bottom: 30px; }
+
+    .app-mockup {
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px; padding: 22px; backdrop-filter: blur(12px);
+    }
+    .app-mockup__top {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 14px; margin-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.85rem;
+    }
+    .app-mockup__status { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-weight: 700; }
+    .app-mockup__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+    .mockup-kpi {
+      background: rgba(12, 28, 23, 0.65); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px; padding: 14px;
+    }
+    .mockup-kpi span { display: block; font-size: 0.78rem; color: rgba(255, 255, 255, 0.68); margin-bottom: 4px; }
+    .mockup-kpi strong { font-size: 1.1rem; color: #ffffff; }
+    .mockup-kpi strong em { font-style: normal; color: var(--primary); font-size: 0.82rem; margin-inline-start: 4px; }
+    .mockup-bar-row { background: rgba(12, 28, 23, 0.65); border-radius: 14px; padding: 14px; }
+    .mockup-bar-label {
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+      font-size: 0.82rem; margin-bottom: 8px; color: rgba(255, 255, 255, 0.85);
+    }
+    .mockup-progress { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+    .mockup-progress__fill { width: 100%; height: 100%; background: var(--primary); border-radius: 99px; }
+
+    .site-footer { background-color: var(--bg-white); border-top: 1px solid var(--border-light); padding-top: 64px; }
+    .values-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 14px 24px; padding: 22px 24px; border-radius: var(--radius-lg);
+      background-color: var(--bg-alt); margin-bottom: 64px;
+    }
+    .value-item { display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; font-weight: 700; color: var(--dark); }
+    .value-item span { font-weight: 500; font-size: 0.85rem; color: var(--primary); }
+    .value-divider { width: 1px; height: 20px; background-color: rgba(12, 28, 23, 0.16); display: none; }
+    @media (min-width: 820px) { .value-divider { display: inline-block; } }
+
+    .footer-main { display: grid; grid-template-columns: 1fr; gap: 40px; padding-bottom: 56px; }
+    @media (min-width: 1024px) { .footer-main { grid-template-columns: 1.3fr 2fr 1.1fr; gap: 36px; } }
+
+    .footer-brand-desc { font-size: 0.95rem; color: var(--text-body); margin: 16px 0 24px; max-width: 310px; }
+    .payment-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .pay-chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 12px;
+      background-color: var(--bg-alt); border: 1px solid var(--border-light);
+      color: var(--dark); font-size: 0.8rem; font-weight: 700;
+    }
+    .social-row { display: flex; align-items: center; gap: 10px; }
+    .social-icon {
+      width: 38px; height: 38px; border-radius: 50%; background-color: var(--bg-alt); color: var(--dark);
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .social-icon:hover { background-color: var(--primary); color: #ffffff; }
+
+    .footer-links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+    @media (min-width: 640px) { .footer-links-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .footer-col h4 { font-size: 0.98rem; font-weight: 700; color: var(--dark); margin-bottom: 16px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a { font-size: 0.9rem; color: var(--text-body); transition: color 0.2s ease; }
+    .footer-col a:hover { color: var(--primary); }
+
+    .contact-card {
+      background-color: var(--primary-tint); border: 1px solid rgba(18, 181, 119, 0.25);
+      border-radius: var(--radius-lg); padding: 26px; align-self: start;
+    }
+    .contact-card h4 { font-size: 1.15rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+    .contact-card p { font-size: 0.9rem; color: var(--text-body); margin-bottom: 18px; }
+    .contact-list { display: flex; flex-direction: column; gap: 10px; }
+    .contact-item {
+      display: flex; align-items: center; justify-content: center; font-size: 0.92rem; font-weight: 700;
+      color: var(--primary); padding: 9px 12px; border-radius: 12px; background: #ffffff;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .contact-item:hover { background-color: var(--primary); color: #ffffff; }
+
+    .footer-bottom { background-color: var(--primary-tint); padding: 20px 0; }
+    .footer-bottom__inner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; font-size: 0.9rem; color: var(--dark); font-weight: 500;
+    }
+    .back-to-top {
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px;
+      border-radius: var(--radius-pill); background-color: #ffffff; color: var(--dark);
+      font-weight: 700; font-size: 0.88rem; box-shadow: 0 4px 12px rgba(12, 28, 23, 0.06);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .back-to-top:hover { background-color: var(--primary); color: #ffffff; }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .rise-item, .reveal {
+        opacity: 1 !important; transform: none !important; filter: none !important;
+        animation: none !important; transition: none !important;
+      }
+      .marquee-track { animation: none !important; }
+      .sector-panel, .sector-panel__img, .sector-panel__desc,
+      .feature-slide, .accordion-panel, .accordion-icon { transition: none !important; }
+    }
+
+    @media (max-width: 768px) { :root { --section-gap: 84px; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="Kayan Al-Maher Agri - Home">
+        <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#12B577"/>
+          <path d="M12 27V13H15.5V19.2L21.5 13H26L19.4 19.6L26.5 27H21.8L15.5 20.3V27H12Z" fill="#0C1C17"/>
+          <circle cx="27.5" cy="13.5" r="3" fill="#FFFFFF"/>
+        </svg>
+        <div>
+          <span class="brand-logo__name">Kayan Al-Maher Agri</span>
+          <span class="brand-logo__tag" lang="ar">كيان الماهر الزراعية</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#divisions">Divisions</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#branches">Branches</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cta" class="account-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <span>Price Portal</span>
+        </a>
+        <a href="index.html" class="lang-btn" id="langToggle" lang="ar" hreflang="ar" aria-label="عرض الصفحة بالعربية">عربي</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenuPanel">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu-panel" id="mobileMenuPanel">
+    <a href="#divisions">Divisions</a>
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+    <a href="#branches">Branches</a>
+    <a href="#contact">Contact</a>
+    <a href="#cta">Instant Price Portal</a>
+  </div>
+
+  <div class="track" id="heroTrack">
+    <section class="hero" id="heroSection" aria-label="Welcome">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80"
+        alt="Green fields and center-pivot farms in Saudi Arabia"
+        fetchpriority="high"
+      />
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <div class="hero__eyebrow rise-item rise-d1">
+          <span class="hero__eyebrow-dot"></span>
+          <span>Qassim • Dawadmi • Sajir • Al-Qurnah</span>
+        </div>
+
+        <h1 class="hero__title rise-item rise-d2">
+          <span class="hero__title-line1">Your complete field partner</span>
+          <span class="hero__title-line2">for supplying agricultural projects</span>
+        </h1>
+
+        <p class="hero__desc rise-item rise-d3">
+          We supply SABIC fertilizers, specialized liquid and suspension formulations, seasonal forage seeds, and vertical pump motors from 75 to 800 HP — wholesale and retail, at the highest quality.
+        </p>
+
+        <div class="hero__cta-group rise-item rise-d4">
+          <a href="#cta" class="btn-pill">
+            <span>Get an instant quote</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#products" class="btn-pill btn-pill--ghost">
+            <span>Browse products</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__offer-bar rise-item rise-d5">
+        <strong>* Flexible payment for farmers:</strong> deferred payment and easy installments via Tamara, Tabby and Emkan Finance — with direct delivery to your farm.
+      </div>
+    </section>
+  </div>
+
+  <section class="social-proof reveal" aria-label="Supply brands and partners">
+    <div class="container">
+      <h2 class="social-proof__title">
+        Serving more than <span class="accent">600</span> farms and center-pivot projects across the Kingdom's farming heartland
+      </h2>
+    </div>
+
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/></svg>
+          <span>SABIC Fertilizers (Urea &amp; DAP)</span>
+        </div>
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          <span>G-Line Liquid &amp; Suspension Fertilizers</span>
+        </div>
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+          <span>Ryegrass &amp; Oat Seeds</span>
+        </div>
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M7 12h10"/></svg>
+          <span>Pump Motors 75–800 HP</span>
+        </div>
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V8M5 12c2-3 5-4 7-4s5 1 7 4"/></svg>
+          <span>High-Purity Humic &amp; Phosphoric Acid</span>
+        </div>
+        <div class="client-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/></svg>
+          <span>Wholesale &amp; Retail for Pivots</span>
+        </div>
+
+        <!-- Duplicate set for a seamless loop -->
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/></svg>
+          <span>SABIC Fertilizers (Urea &amp; DAP)</span>
+        </div>
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          <span>G-Line Liquid &amp; Suspension Fertilizers</span>
+        </div>
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+          <span>Ryegrass &amp; Oat Seeds</span>
+        </div>
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M7 12h10"/></svg>
+          <span>Pump Motors 75–800 HP</span>
+        </div>
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V8M5 12c2-3 5-4 7-4s5 1 7 4"/></svg>
+          <span>High-Purity Humic &amp; Phosphoric Acid</span>
+        </div>
+        <div class="client-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/></svg>
+          <span>Wholesale &amp; Retail for Pivots</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="divisions">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">
+          <span class="eyebrow__line"></span>
+          <span>Complete supply from one source</span>
+        </div>
+        <h2 class="section-title">What does <span class="accent">your farm need</span> today?</h2>
+        <p class="section-lead">Every essential production input and piece of operating equipment for your agricultural project — under one roof, with specialist engineering support.</p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-card__visual">
+            <svg viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="64" y="28" width="92" height="86" rx="18" fill="#0C1C17"/>
+              <path d="M110 46C110 46 92 66 92 78C92 87.9411 100.059 96 110 96C119.941 96 128 87.9411 128 78C128 66 110 46 110 46Z" fill="#12B577"/>
+              <circle cx="104" cy="76" r="3.5" fill="#FFFFFF" fill-opacity="0.75"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Granular &amp; Liquid Fertilizers</h3>
+            <p class="product-card__desc">Direct supply of SABIC Urea and DAP, balanced NPK compounds, humic and phosphoric acid, plus the specialized G-Line fertilizer range.</p>
+            <a href="#cta" class="discover-link">Request the price list <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__visual">
+            <svg viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="110" cy="70" r="50" fill="#12B577" fill-opacity="0.14"/>
+              <path d="M110 106V40" stroke="#0C1C17" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M110 86C94 86 84 76 84 62C98 62 110 72 110 86Z" fill="#12B577"/>
+              <path d="M110 70C126 70 136 60 136 46C122 46 110 56 110 70Z" fill="#12B577"/>
+              <path d="M110 54C96 54 88 45 88 33C100 33 110 42 110 54Z" fill="#0C1C17"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Forage &amp; Grain Seeds</h3>
+            <p class="product-card__desc">High-germination, high-purity seasonal seeds including alfalfa, Italian ryegrass, forage oats and certified barley for center-pivot projects.</p>
+            <a href="#cta" class="discover-link">Check availability <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__visual">
+            <svg viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="76" y="24" width="68" height="72" rx="14" fill="#0C1C17"/>
+              <line x1="88" y1="38" x2="132" y2="38" stroke="#12B577" stroke-width="3" stroke-linecap="round"/>
+              <line x1="88" y1="50" x2="132" y2="50" stroke="#12B577" stroke-width="3" stroke-linecap="round"/>
+              <line x1="88" y1="62" x2="132" y2="62" stroke="#12B577" stroke-width="3" stroke-linecap="round"/>
+              <rect x="96" y="96" width="28" height="20" rx="4" fill="#12B577"/>
+              <circle cx="110" cy="80" r="6" fill="#FFFFFF"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Vertical Pump Motors</h3>
+            <p class="product-card__desc">Supply and installation of Vertical Hollow Shaft electric motors for turbine well pumps, from 75 HP up to 800 HP.</p>
+            <a href="#cta" class="discover-link">Request a technical offer <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="products">
+    <div class="container">
+      <div class="eyebrow">
+        <span class="eyebrow__line"></span>
+        <span>Certified quality for the season</span>
+      </div>
+      <h2 class="section-title" style="margin-bottom: 44px;">Products built to raise <span class="accent">yield per hectare</span></h2>
+
+      <div class="features-layout">
+        <div class="accordion-list" id="featureAccordion">
+          <div class="accordion-item is-active" data-index="0">
+            <button type="button" class="accordion-trigger" aria-expanded="true">
+              <span>SABIC core fertilizers (Urea 46% &amp; DAP 18-46-0)</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                Regular supply at competitive prices for wholesalers and large farms, delivered straight to your project site, with fast shipment scheduling all season long.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-index="1">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>G-Line liquid &amp; suspension fertilizer series</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                Highly soluble, fast-absorbing formulations including G Prime, G Grass, G Potash, G Force and GP Plus — enriched with plant amino acids to boost tillering and yield.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-index="2">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Seasonal forage seeds (ryegrass, oats, alfalfa)</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                Carefully selected, tested seed for maximum germination and freedom from weed seeds — giving ideal stand density and more cuts per season.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-index="3">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Vertical well motors from 75 to 800 HP</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                Heavy-duty motors built for hard work in hot climates, matched to your well depth and pump discharge specifications.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-visual" aria-live="polite">
+          <div class="feature-slide is-active" data-slide="0">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1100&q=80" alt="SABIC Urea and DAP fertilizer supply" loading="lazy" />
+            <div class="feature-slide__caption">
+              <span>SABIC fertilizers — direct supply to farms and distributors</span>
+              <span class="feature-slide__badge">Ready to ship</span>
+            </div>
+          </div>
+
+          <div class="feature-slide" data-slide="1">
+            <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1100&q=80" alt="G-Line liquid and suspension fertilizers" loading="lazy" />
+            <div class="feature-slide__caption">
+              <span>High-efficiency G-Line liquid &amp; suspension formulas</span>
+              <span class="feature-slide__badge">Fast uptake</span>
+            </div>
+          </div>
+
+          <div class="feature-slide" data-slide="2">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=80" alt="Seasonal forage and ryegrass seeds" loading="lazy" />
+            <div class="feature-slide__caption">
+              <span>Italian ryegrass, oat and alfalfa seeds</span>
+              <span class="feature-slide__badge">High purity</span>
+            </div>
+          </div>
+
+          <div class="feature-slide" data-slide="3">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=1100&q=80" alt="Vertical pump motors from 75 to 800 HP" loading="lazy" />
+            <div class="feature-slide__caption">
+              <span>Vertical turbine pump motors 75 – 800 HP</span>
+              <span class="feature-slide__badge">Heavy duty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt reveal" id="services">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">
+          <span class="eyebrow__line"></span>
+          <span>More than just supply</span>
+        </div>
+        <h2 class="section-title">Engineering services that <span class="accent">complete</span> your season</h2>
+        <p class="section-lead">We're with you from planning your fertilization program to delivering inputs and making payment easy.</p>
+      </div>
+
+      <div class="addons-grid">
+        <article class="addon-card addon-card--dark">
+          <div>
+            <div class="addon-card__num">01</div>
+            <h3 class="addon-card__title">Field consulting &amp;<br />fertilization programs</h3>
+            <p class="addon-card__desc">Custom irrigation, fertilization and crop-protection programs for every crop and growth stage, supervised in the field by specialist agronomists.</p>
+          </div>
+          <a href="#cta" class="addon-card__link">Talk to an agronomist <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="addon-card addon-card--primary">
+          <div>
+            <div class="addon-card__num">02</div>
+            <h3 class="addon-card__title">Flexible payment &amp;<br />deferred terms</h3>
+            <p class="addon-card__desc">Payment options that fit your harvest cycle — approved deferred payment, or instant installments with Tamara, Tabby and Emkan.</p>
+          </div>
+          <a href="#cta" class="addon-card__link">Ask about payment options <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="addon-card addon-card--white">
+          <div>
+            <div class="addon-card__num">03</div>
+            <h3 class="addon-card__title">Hectar smart<br />farm management</h3>
+            <p class="addon-card__desc">Our cloud platform for tracking pivot running hours, fertilization schedules and the costs of every field circle — right from your phone.</p>
+          </div>
+          <a href="https://erp.kayanagri.co" target="_blank" rel="noopener" class="addon-card__link">Explore Hectar <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="statsSection">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">
+          <span class="eyebrow__line"></span>
+          <span>Trusted across the Kingdom</span>
+        </div>
+        <h2 class="section-title">Numbers that reflect <span class="accent">our field presence</span></h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-card__number" data-target="600" data-prefix="+" data-suffix="">0</div>
+          <div class="stat-card__label">Farms and agricultural projects</div>
+          <p class="stat-card__sub">Served with ongoing supply and consulting</p>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card__number" data-target="4" data-prefix="" data-suffix="">0</div>
+          <div class="stat-card__label">Main regions of presence &amp; distribution</div>
+          <p class="stat-card__sub">Qassim, Dawadmi, Sajir and Al-Qurnah</p>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card__number" data-target="800" data-prefix="" data-suffix=" HP">0</div>
+          <div class="stat-card__label">Turbine motor capacity supplied</div>
+          <p class="stat-card__sub">Full coverage from 75 HP up to 800 HP</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="branches">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="eyebrow">
+          <span class="eyebrow__line"></span>
+          <span>Close to your farm, wherever it is</span>
+        </div>
+        <h2 class="section-title">Covering the key <span class="accent">farming regions</span></h2>
+        <p class="section-lead">Our direct presence in the main production hubs means fast delivery and stock availability at peak times.</p>
+      </div>
+
+      <div class="expanding-panels" id="expandingPanels">
+        <div class="sector-panel is-active" tabindex="0">
+          <img class="sector-panel__img" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80" alt="Qassim and Unaizah branch" loading="lazy" />
+          <div class="sector-panel__gradient"></div>
+          <div class="sector-panel__info">
+            <span class="sector-panel__tag">Qassim</span>
+            <h3 class="sector-panel__title">Qassim &amp; Unaizah</h3>
+            <p class="sector-panel__desc">Complete supply of fertilizers, electric motors and forage seeds for projects in Qassim and the Central Region.</p>
+          </div>
+        </div>
+
+        <div class="sector-panel is-neighbor" tabindex="0">
+          <img class="sector-panel__img" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1000&q=80" alt="Dawadmi branch" loading="lazy" />
+          <div class="sector-panel__gradient"></div>
+          <div class="sector-panel__info">
+            <span class="sector-panel__tag">Dawadmi</span>
+            <h3 class="sector-panel__title">Dawadmi</h3>
+            <p class="sector-panel__desc">Fast service for center-pivot projects with granular and liquid fertilizers and approved crop-protection products.</p>
+          </div>
+        </div>
+
+        <div class="sector-panel" tabindex="0">
+          <img class="sector-panel__img" src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1000&q=80" alt="Sajir branch" loading="lazy" />
+          <div class="sector-panel__gradient"></div>
+          <div class="sector-panel__info">
+            <span class="sector-panel__tag">Sajir</span>
+            <h3 class="sector-panel__title">Sajir</h3>
+            <p class="sector-panel__desc">Seasonal forage seeds, Urea, DAP and specialized fertilization programs for forage and grain farms.</p>
+          </div>
+        </div>
+
+        <div class="sector-panel" tabindex="0">
+          <img class="sector-panel__img" src="https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?auto=format&fit=crop&w=1000&q=80" alt="Al-Qurnah branch" loading="lazy" />
+          <div class="sector-panel__gradient"></div>
+          <div class="sector-panel__info">
+            <span class="sector-panel__tag">Al-Qurnah</span>
+            <h3 class="sector-panel__title">Al-Qurnah</h3>
+            <p class="sector-panel__desc">A distribution and engineering consulting point serving farms' daily and urgent needs without delay.</p>
+          </div>
+        </div>
+
+        <div class="sector-panel" tabindex="0">
+          <img class="sector-panel__img" src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=80" alt="Logistics supply to all regions of the Kingdom" loading="lazy" />
+          <div class="sector-panel__gradient"></div>
+          <div class="sector-panel__info">
+            <span class="sector-panel__tag">Direct shipping</span>
+            <h3 class="sector-panel__title">Large agricultural projects</h3>
+            <p class="sector-panel__desc">Seasonal contracts and full-truckload deliveries straight from the factory to project warehouses in every region.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="cta">
+    <div class="container">
+      <div class="final-cta-box">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow__line"></span>
+            <span>Your season starts here</span>
+          </div>
+          <h2 class="final-cta__title">Get your <span class="accent">instant quote</span> now</h2>
+          <p class="final-cta__desc">
+            Contact the Kayan Al-Maher sales team and agronomists directly for wholesale and retail prices and delivery options to your farm.
+          </p>
+          <!-- TODO: replace 966500000000 with the real WhatsApp number -->
+          <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn-pill">
+            <span>Order via WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="app-mockup" aria-label="Kayan Al-Maher instant price portal">
+          <div class="app-mockup__top">
+            <strong>Instant Price &amp; Supply Portal</strong>
+            <span class="app-mockup__status">● Updated daily</span>
+          </div>
+          <div class="app-mockup__grid">
+            <div class="mockup-kpi">
+              <span>SABIC fertilizers (Urea / DAP)</span>
+              <strong>Wholesale &amp; retail <em>ships now</em></strong>
+            </div>
+            <div class="mockup-kpi">
+              <span>Seasonal forage seeds</span>
+              <strong>Ryegrass <em>&amp; oats</em></strong>
+            </div>
+          </div>
+          <div class="mockup-bar-row">
+            <div class="mockup-bar-label">
+              <span>Flexible payment options for farms</span>
+              <strong style="color: var(--primary);">Deferred • Tamara • Tabby • Emkan</strong>
+            </div>
+            <div class="mockup-progress">
+              <div class="mockup-progress__fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="values-bar" aria-label="Our values">
+        <div class="value-item">Guaranteed quality <span lang="ar">الجودة</span></div>
+        <span class="value-divider" aria-hidden="true"></span>
+        <div class="value-item">Fast delivery <span lang="ar">السرعة</span></div>
+        <span class="value-divider" aria-hidden="true"></span>
+        <div class="value-item">Agronomy support <span lang="ar">الدعم الهندسي</span></div>
+        <span class="value-divider" aria-hidden="true"></span>
+        <div class="value-item">Transparency <span lang="ar">الشفافية</span></div>
+        <span class="value-divider" aria-hidden="true"></span>
+        <div class="value-item">Lasting partnership <span lang="ar">الشراكة</span></div>
+      </div>
+
+      <div class="footer-main">
+        <div>
+          <a href="#" class="brand-logo">
+            <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="12" fill="#12B577"/>
+              <path d="M12 27V13H15.5V19.2L21.5 13H26L19.4 19.6L26.5 27H21.8L15.5 20.3V27H12Z" fill="#0C1C17"/>
+              <circle cx="27.5" cy="13.5" r="3" fill="#FFFFFF"/>
+            </svg>
+            <div>
+              <span class="brand-logo__name">Kayan Al-Maher Agri</span>
+              <span class="brand-logo__tag" lang="ar">كيان الماهر الزراعية</span>
+            </div>
+          </a>
+
+          <p class="footer-brand-desc">
+            Supplying fertilizers, crop protection, forage seeds and vertical pump motors to agricultural projects in Saudi Arabia.
+          </p>
+
+          <div class="payment-badges" aria-label="Accepted payment methods">
+            <span class="pay-chip">Tamara</span>
+            <span class="pay-chip">Tabby</span>
+            <span class="pay-chip">Emkan</span>
+            <span class="pay-chip">mada / Bank transfer</span>
+          </div>
+
+          <div class="social-row">
+            <a href="https://www.tiktok.com/@kayan.agri" target="_blank" rel="noopener" class="social-icon" aria-label="TikTok @kayan.agri">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+            <a href="https://www.kayanagri.co" target="_blank" rel="noopener" class="social-icon" aria-label="Official website">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#products">SABIC fertilizers</a></li>
+              <li><a href="#products">G-Line liquid fertilizers</a></li>
+              <li><a href="#products">Seasonal forage seeds</a></li>
+              <li><a href="#products">Vertical pump motors</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Branches</h4>
+            <ul>
+              <li><a href="#branches">Qassim (Unaizah)</a></li>
+              <li><a href="#branches">Dawadmi</a></li>
+              <li><a href="#branches">Sajir</a></li>
+              <li><a href="#branches">Al-Qurnah</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Digital</h4>
+            <ul>
+              <li><a href="https://erp.kayanagri.co" target="_blank" rel="noopener">Hectar farm management</a></li>
+              <li><a href="#cta">Instant price portal</a></li>
+              <li><a href="#services">Engineering consulting</a></li>
+              <li><a href="#services">Deferred payment</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#statsSection">About us</a></li>
+              <li><a href="#cta">Request a quote</a></li>
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Terms &amp; conditions</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h4>Contact us</h4>
+          <p>Our sales team and agronomists are ready to help and prepare your farm's orders.</p>
+          <div class="contact-list">
+            <a href="https://www.kayanagri.co" target="_blank" rel="noopener" class="contact-item">www.kayanagri.co</a>
+            <a href="https://www.tiktok.com/@kayan.agri" target="_blank" rel="noopener" class="contact-item">@kayan.agri</a>
+            <a href="mailto:info@kayanagri.co" class="contact-item">info@kayanagri.co</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <span>© <span id="year">2026</span> Kayan Al-Maher Agri. All rights reserved — Kingdom of Saudi Arabia.</span>
+        <button type="button" class="back-to-top" id="backToTop">
+          <span>Back to top</span>
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* 1. Header shadow & mobile menu */
+      const siteHeader = document.getElementById('siteHeader');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenuPanel = document.getElementById('mobileMenuPanel');
+
+      function closeMobileMenu() {
+        mobileMenuPanel.classList.remove('is-open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenuPanel.classList.toggle('is-open');
+        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      mobileMenuPanel.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMobileMenu));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMobileMenu(); });
+
+      /* 2. Hero shutter — rAF loop runs only while moving */
+      const heroTrack = document.getElementById('heroTrack');
+      const heroSection = document.getElementById('heroSection');
+
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let rafId = null;
+
+      function renderShutter() {
+        currentProgress += (targetProgress - currentProgress) * 0.14;
+        const settled = Math.abs(targetProgress - currentProgress) < 0.0005;
+        if (settled) currentProgress = targetProgress;
+
+        const isMobile = window.innerWidth < 768;
+        const maxInset = isMobile ? 20 : 64;
+        const maxRadius = isMobile ? 20 : 24;
+        heroSection.style.clipPath =
+          `inset(${(currentProgress * maxInset).toFixed(2)}px round ${(currentProgress * maxRadius).toFixed(2)}px)`;
+
+        rafId = settled ? null : requestAnimationFrame(renderShutter);
+      }
+
+      function updateScrollTarget() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        siteHeader.classList.toggle('has-shadow', scrollY > 24);
+
+        if (prefersReducedMotion) return;
+        const scrolledInside = Math.max(0, scrollY - heroTrack.offsetTop);
+        targetProgress = Math.min(1, scrolledInside / 600);
+        if (rafId === null) rafId = requestAnimationFrame(renderShutter);
+      }
+
+      window.addEventListener('scroll', updateScrollTarget, { passive: true });
+      window.addEventListener('resize', updateScrollTarget, { passive: true });
+      updateScrollTarget();
+
+      /* 3. Product accordion + crossfading image */
+      const accordionItems = document.querySelectorAll('#featureAccordion .accordion-item');
+      const featureSlides = document.querySelectorAll('.features-visual .feature-slide');
+
+      accordionItems.forEach((item) => {
+        const trigger = item.querySelector('.accordion-trigger');
+        trigger.addEventListener('click', () => {
+          const targetIdx = item.getAttribute('data-index');
+          accordionItems.forEach((el) => {
+            el.classList.remove('is-active');
+            el.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+          });
+          item.classList.add('is-active');
+          trigger.setAttribute('aria-expanded', 'true');
+          featureSlides.forEach((slide) => {
+            slide.classList.toggle('is-active', slide.getAttribute('data-slide') === targetIdx);
+          });
+        });
+      });
+
+      /* 4. Branches — expanding panels */
+      const panels = Array.from(document.querySelectorAll('#expandingPanels .sector-panel'));
+
+      function setActivePanel(activeIndex) {
+        panels.forEach((panel, idx) => {
+          panel.classList.remove('is-active', 'is-neighbor');
+          if (idx === activeIndex) panel.classList.add('is-active');
+          else if (Math.abs(idx - activeIndex) === 1) panel.classList.add('is-neighbor');
+        });
+      }
+
+      panels.forEach((panel, idx) => {
+        panel.addEventListener('mouseenter', () => { if (window.innerWidth >= 900) setActivePanel(idx); });
+        panel.addEventListener('click', () => setActivePanel(idx));
+        panel.addEventListener('focus', () => setActivePanel(idx));
+      });
+
+      /* 5. Animated counters */
+      const statNumbers = document.querySelectorAll('.stat-card__number');
+      let statsAnimated = false;
+
+      function animateCounters() {
+        if (statsAnimated) return;
+        statsAnimated = true;
+
+        statNumbers.forEach((el) => {
+          const target = Number(el.getAttribute('data-target')) || 0;
+          const prefix = el.getAttribute('data-prefix') || '';
+          const suffix = el.getAttribute('data-suffix') || '';
+
+          if (prefersReducedMotion) {
+            el.textContent = `${prefix}${target}${suffix}`;
+            return;
+          }
+
+          const duration = 1600;
+          const startTime = performance.now();
+          function tick(now) {
+            const progress = Math.min(1, (now - startTime) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = `${prefix}${Math.round(eased * target)}${suffix}`;
+            if (progress < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+      }
+
+      const statsSection = document.getElementById('statsSection');
+      if (statsSection && 'IntersectionObserver' in window) {
+        const statsObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              animateCounters();
+              statsObserver.disconnect();
+            }
+          });
+        }, { threshold: 0.3 });
+        statsObserver.observe(statsSection);
+      } else {
+        animateCounters();
+      }
+
+      /* 6. Fade-up reveal on scroll */
+      const revealEls = document.querySelectorAll('.reveal');
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => revealObserver.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      /* 7. Back to top */
+      const backToTopBtn = document.getElementById('backToTop');
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+        });
+      }
+
+      /* 8. Copyright year */
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
