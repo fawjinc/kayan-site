@@ -334,25 +334,6 @@
     .raw-card--soon { opacity: 0.85; }
     .raw-card--soon .raw-card__brand { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .raw-card input { width: 90px; }
-    .board-subtitle { font-family: var(--display); font-size: 1.15rem; font-weight: 800; margin: 26px 0 14px; color: var(--gold); }
-    .raw-board > .board-subtitle:first-of-type { margin-top: 0; }
-    .raw-board--combined { margin-bottom: 0; }
-    .raw-board--combined .search-input { background: #17271c; border-color: #24382B; color: #fff; }
-    .raw-board--combined .search-input::placeholder { color: #8fa596; }
-    .raw-board--combined .sync-status { color: #b8c7bc; }
-    .raw-board--combined .p-card { background: #17271c; border-color: #24382B; color: #fff; }
-    .raw-board--combined .p-card:hover { border-color: var(--leaf); }
-    .raw-board--combined .p-card__media { background: radial-gradient(circle at 50% 60%, #2a4232 0%, #17271c 75%); }
-    .raw-board--combined .p-card__media--icon { color: var(--leaf); }
-    .raw-board--combined .p-card__meta { color: var(--leaf); }
-    .raw-board--combined .p-card__price small { color: #b8c7bc; }
-    .raw-board--combined .p-card__price s { color: #f0a08f; }
-    .raw-board--combined .p-card__ask { color: var(--gold); }
-    .raw-board--combined .p-card__bnpl { background: #0f1d14; color: #dfe8e1; }
-    .raw-board--combined .p-card__bnpl b { color: var(--leaf); }
-    .raw-board--combined .p-card__select { background: #0f1d14; border-color: #24382B; color: #fff; }
-    .raw-board--combined .btn--outline { border-color: #5b7563; color: #fff; }
-    .raw-board--combined .grid-empty { color: #b8c7bc; }
     .raw-card__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .raw-card .btn--outline { border-color: #5b7563; color: #fff; }
     .raw-card .btn--outline:hover { background: #fff; color: var(--ink); }
@@ -908,22 +889,20 @@
         </div>
       </div>
 
-      <div class="raw-board raw-board--combined" id="raw-prices">
+      <div class="raw-board" id="raw-prices">
         <div class="raw-board__head">
-          <h3>أسعار الجملة وعروض الموسم</h3>
+          <h3>أسعار الخامات اليوم</h3>
           <span class="live-dot">الأسعار تتحدث يومياً حسب السوق</span>
         </div>
-        <h4 class="board-subtitle">تسعير الجملة اليوم</h4>
         <div class="raw-grid" id="rawGrid"></div>
-
-        <h4 class="board-subtitle" id="season-offers">عروض الموسم</h4>
-        <div class="products-toolbar">
-          <input type="search" class="search-input" id="fertSearch" placeholder="ابحث: 20-20-20، هيوميك، فسفور…" aria-label="ابحث في الأسمدة" />
-          <span class="sync-status" id="syncStatus">جارٍ تحميل المنتجات…</span>
-        </div>
-        <div class="product-grid" id="fertGrid" aria-live="polite"></div>
-        <div class="more-row"><button type="button" class="btn btn--outline" id="fertMore" hidden>عرض المزيد</button></div>
       </div>
+
+      <div class="products-toolbar">
+        <input type="search" class="search-input" id="fertSearch" placeholder="ابحث: 20-20-20، هيوميك، فسفور…" aria-label="ابحث في الأسمدة" />
+        <span class="sync-status" id="syncStatus">جارٍ تحميل المنتجات…</span>
+      </div>
+      <div class="product-grid" id="fertGrid" aria-live="polite"></div>
+      <div class="more-row"><button type="button" class="btn btn--outline" id="fertMore" hidden>عرض المزيد</button></div>
       <p class="note">الأسعار بالريال السعودي وقد تتغير حسب الكمية والتوفر. التقسيط حسب الحد المتاح لك في تابي أو تمارا.</p>
     </div>
   </section>
