@@ -553,6 +553,10 @@
                   <span class="mega-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
                   <span><h4>أسعار الخامات اليوم</h4><p>يوريا وداب سابك وسلفات المغنيسيوم</p></span>
                 </a>
+                <a href="#manuchar" class="mega-card">
+                  <span class="mega-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2.7l5.7 5.7a8 8 0 1 1-11.3 0z"/></svg></span>
+                  <span><h4>أسمدة مانوشار أجرو</h4><p>MKP وMAP ويوريا فوسفات وسلفات البوتاسيوم</p></span>
+                </a>
                 <a href="#seeds" class="mega-card">
                   <span class="mega-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
                   <span><h4>بذور الأعلاف الموسمية</h4><p>راي جراس إيطالي، شوفان، شعير، برسيم</p></span>
@@ -643,6 +647,7 @@
         <div class="mobile-sublist" id="m-products">
           <a href="#fertilizers" class="mobile-subcard"><strong>الأسمدة والذوّابات</strong><span>هيوميك، فسفور، ذوّابات — بالتقسيط</span></a>
           <a href="#raw-prices" class="mobile-subcard"><strong>أسعار الخامات اليوم</strong><span>يوريا وداب سابك وسلفات المغنيسيوم</span></a>
+          <a href="#manuchar" class="mobile-subcard"><strong>أسمدة مانوشار أجرو</strong><span>MKP وMAP ويوريا فوسفات وسلفات البوتاسيوم</span></a>
           <a href="#seeds" class="mobile-subcard"><strong>بذور الأعلاف الموسمية</strong><span>راي جراس، شوفان، شعير، برسيم</span></a>
           <a href="#equipment" class="mobile-subcard"><strong>المضخات وقطع الغيار</strong><span>محركات 75–800 حصان وقطع المحاور</span></a>
           <a href="#private-label" class="mobile-subcard"><strong>منتجاتنا الخاصة — قريباً</strong><span>الخط البلجيكي وسلسلة G-Line</span></a>
@@ -826,7 +831,7 @@
       <a href="#fertilizers" class="cat-card">
         <span class="cat-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2.7l5.7 5.7a8 8 0 1 1-11.3 0z"/></svg></span>
         <span class="cat-card__title">الأسمدة والمواد الخام</span>
-        <span class="cat-card__sub">يوريا وداب سابك، سلفات المغنيسيوم، ذوّابات وهيوميك</span>
+        <span class="cat-card__sub">يوريا وداب سابك، أسمدة مانوشار، ذوّابات وهيوميك</span>
       </a>
       <a href="#seeds" class="cat-card">
         <span class="cat-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21V9"/><path d="M12 15c-4 0-6-2.5-6-6 3.5 0 6 2.5 6 6zM12 12c4 0 6-2.5 6-6-3.5 0-6 2.5-6 6z"/></svg></span>
@@ -863,6 +868,14 @@
           <span class="live-dot">الأسعار تتحدث يومياً حسب السوق</span>
         </div>
         <div class="raw-grid" id="rawGrid"></div>
+      </div>
+
+      <div class="raw-board raw-board--manuchar" id="manuchar">
+        <div class="raw-board__head">
+          <h3>أسمدة مانوشار أجرو <bdi dir="ltr">Manuchar Agro</bdi></h3>
+          <span class="live-dot">أسمدة ذوّابة وكبريتات — السعر حسب الكمية</span>
+        </div>
+        <div class="raw-grid" id="manucharGrid"></div>
       </div>
 
       <div class="products-toolbar">
@@ -1057,6 +1070,7 @@
         <div><h4>المنتجات</h4><ul>
           <li><a href="#fertilizers">أسمدة سابك — يوريا وداب</a></li>
           <li><a href="#raw-prices">سلفات المغنيسيوم</a></li>
+          <li><a href="#manuchar">أسمدة مانوشار أجرو</a></li>
           <li><a href="#seeds">بذور الأعلاف الموسمية</a></li>
           <li><a href="#equipment">محركات المضخات وقطع الغيار</a></li>
         </ul></div>
@@ -1148,6 +1162,16 @@
         { id: 'raw-urea', brand: 'سابك SABIC', name: 'يوريا 46%', spec: 'نيتروجين 46% — محبب', units: ['كيس 50 كجم', 'طن'] },
         { id: 'raw-dap', brand: 'سابك SABIC', name: 'داب DAP', spec: 'فوسفات الأمونيوم الثنائي 18-46-0', units: ['كيس 50 كجم', 'طن'] },
         { id: 'raw-mgso4', brand: 'خامات', name: 'سلفات المغنيسيوم', spec: 'كبريتات المغنيسيوم — للتسميد والرش', units: ['كيس 25 كجم', 'طن'] },
+      ];
+
+      // أسمدة مانوشار أجرو: تسعيرة عند الطلب
+      const MANUCHAR = [
+        { id: 'mn-mkp', brand: 'مانوشار أجرو Manuchar Agro', name: 'MKP 0-52-34', spec: 'فوسفات أحادي البوتاسيوم — فوسفور 52% وبوتاسيوم 34%، ذوّاب بالكامل', units: ['كيس', 'طن'] },
+        { id: 'mn-map', brand: 'مانوشار أجرو Manuchar Agro', name: 'MAP 12-61-0', spec: 'فوسفات أحادي الأمونيوم — نيتروجين 12% وفوسفور 61%، ذوّاب', units: ['كيس', 'طن'] },
+        { id: 'mn-up', brand: 'مانوشار أجرو Manuchar Agro', name: 'يوريا فوسفات 17-44-0', spec: 'UP — نيتروجين 17% وفوسفور 44%، حمضي ذوّاب لخطوط التنقيط والمحاور', units: ['كيس', 'طن'] },
+        { id: 'mn-sop', brand: 'مانوشار أجرو Manuchar Agro', name: 'سلفات البوتاسيوم SOP', spec: 'بوتاسيوم 50% وكبريت — خالٍ من الكلوريد', units: ['كيس 25 كجم', 'طن'] },
+        { id: 'mn-mgso4', brand: 'مانوشار أجرو Manuchar Agro', name: 'سلفات المغنيسيوم', spec: 'كبريتات المغنيسيوم — للتسميد والرش', units: ['كيس 25 كجم', 'طن'] },
+        { id: 'mn-as', brand: 'مانوشار أجرو Manuchar Agro', name: 'سلفات الأمونيوم', spec: 'نيتروجين 21% وكبريت — للتربة القلوية', units: ['كيس', 'طن'] },
       ];
 
       // صور المنتجات المفرغة من حملة تمارا (تُربط بمنتجات دفترة بالكلمات المفتاحية)
@@ -1297,8 +1321,8 @@
         return card;
       }
 
-      // الخامات
-      RAW.forEach((r) => {
+      // الخامات وأسمدة مانوشار
+      const rawCard = (r, gridId) => {
         const c = el('article', 'raw-card');
         c.append(el('div', 'raw-card__brand', r.brand), el('h4', 'raw-card__name', r.name), el('div', 'raw-card__spec', r.spec));
         const price = el('div', 'raw-card__price', 'سعر اليوم: اطلب التسعيرة'); price.id = `price-${r.id}`; c.append(price);
@@ -1313,8 +1337,10 @@
         const updQuote = () => { quote.href = waLink(`السلام عليكم، أبغى تسعيرة اليوم:\n${r.name} (${r.brand})\nالكمية: ${qty.value} ${sel.value}`); };
         sel.addEventListener('change', updQuote); qty.addEventListener('input', updQuote); updQuote();
         actions.append(add, quote); c.append(actions);
-        $('#rawGrid').append(c);
-      });
+        $(gridId).append(c);
+      };
+      RAW.forEach((r) => rawCard(r, '#rawGrid'));
+      MANUCHAR.forEach((r) => rawCard(r, '#manucharGrid'));
 
       SEEDS.forEach((s) => $('#seedGrid').append(productCard({ ...s, icon: 'seed' }, { askText: 'السعر حسب الكمية والموسم' })));
       EQUIP.forEach((e, i) => $('#equipGrid').append(productCard({ ...e, icon: i === 0 ? 'motor' : 'gear' }, { askText: 'عرض فني وسعر حسب المواصفات' })));
