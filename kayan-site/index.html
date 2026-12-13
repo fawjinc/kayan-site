@@ -1178,10 +1178,11 @@
 
       // أسمدة مانوشار أجرو: تسعيرة عند الطلب
       const MB = 'مانوشار أجرو Manuchar Agro';
+      const IMG_M = 'assets/products/web/';
       const MANUCHAR = [
-        { id: 'mn-up', brand: MB, name: 'ماجنوم — يوريا فوسفات 17-44-0', spec: 'UP — نيتروجين 17% وفوسفور 44%، حمضي ذوّاب لخطوط التنقيط والمحاور', units: ['كيس 25 كجم', 'طن'] },
-        { id: 'mn-mkp', brand: MB, name: 'MKP 0-52-34', spec: 'فوسفات أحادي البوتاسيوم — فوسفور 52% وبوتاسيوم 34%، ذوّاب بالكامل', units: ['كيس 25 كجم', 'طن'] },
-        { id: 'mn-mgso4', brand: MB, name: 'سلفات المغنيسيوم', spec: 'كبريتات المغنيسيوم — للتسميد والرش', units: ['كيس 25 كجم', 'طن'], origins: ['محلي', 'مستورد'] },
+        { id: 'mn-up', brand: MB, name: 'ماجنوم — يوريا فوسفات 17-44-0', spec: 'UP — نيتروجين 17% وفوسفور 44%، حمضي ذوّاب لخطوط التنقيط والمحاور', units: ['كيس 25 كجم', 'طن'], meta: 'مانوشار أجرو · نيتروجين 17% وفوسفور 44%', image: IMG_M + 'manuchar-up.png' },
+        { id: 'mn-mkp', brand: MB, name: 'MKP 0-52-34', spec: 'فوسفات أحادي البوتاسيوم — فوسفور 52% وبوتاسيوم 34%، ذوّاب بالكامل', units: ['كيس 25 كجم', 'طن'], meta: 'مانوشار أجرو · فوسفور 52% وبوتاسيوم 34%', image: IMG_M + 'manuchar-mkp.png' },
+        { id: 'mn-mgso4', brand: MB, name: 'سلفات المغنيسيوم', spec: 'كبريتات المغنيسيوم — للتسميد والرش', units: ['كيس 25 كجم', 'طن'], origins: ['محلي', 'مستورد'], meta: 'مانوشار أجرو · أكسيد مغنيسيوم 16% وكبريت 13%', image: IMG_M + 'manuchar-mgso4.png' },
       ];
       const MANUCHAR_SOON = [
         { id: 'mn-map', brand: MB, name: 'MAP 12-61-0', spec: 'فوسفات أحادي الأمونيوم — نيتروجين 12% وفوسفور 61%، ذوّاب' },
@@ -1373,7 +1374,7 @@
         $(gridId).append(c);
       };
       RAW.forEach((r) => rawCard(r, '#rawGrid'));
-      MANUCHAR.forEach((r) => $('#manucharGrid').append(productCard({ id: r.id, name: r.name, meta: r.brand, units: r.units, origins: r.origins, image: r.image || '', icon: 'gear' }, { askText: 'السعر حسب الكمية والعبوة' })));
+      MANUCHAR.forEach((r) => $('#manucharGrid').append(productCard({ id: r.id, name: r.name, meta: r.meta || r.brand, units: r.units, origins: r.origins, image: r.image || '', icon: 'gear' }, { askText: 'السعر حسب الكمية والعبوة' })));
       MANUCHAR_SOON.forEach((r) => $('#manucharGrid').append(productCard({ id: r.id, name: r.name, meta: r.brand, image: r.image || '', icon: 'gear', badge: 'قريباً' }, { askText: 'قريباً', soon: true })));
 
       SEEDS.forEach((s) => $('#seedGrid').append(productCard({ ...s, icon: 'seed' }, { askText: 'السعر حسب الكمية والموسم' })));
