@@ -708,21 +708,32 @@
           <p class="section-lead">أسمدة ذوّابة وكبريتات للتسميد والرش. اختر المنتج والعبوة والكمية، واطلب تسعيرتك فوراً على واتساب.</p>
         </div>
       </div>
-      <div class="raw-board raw-board--manuchar">
-        <div class="raw-board__head">
-          <h3>منتجات مانوشار المتوفرة</h3>
-          <span class="live-dot">السعر حسب الكمية والعبوة</span>
-        </div>
-        <div class="raw-grid" id="manucharGrid"></div>
-        <h4 class="manuchar-soon__title">قريباً من مانوشار أجرو</h4>
-        <div class="raw-grid" id="manucharSoonGrid"></div>
-      </div>
+      <div class="product-grid" id="manucharGrid"></div>
     </div>
   </section>
 
   <!-- ===================== السلايد شو: لوحات متمددة =====================
        data-kp-active = رقم اللوحة المفتوحة افتراضياً (يبدأ من 1)
        اختياري: data-kp-line-duration / data-kp-title-delay / data-kp-text-delay بالثواني -->
+  <section class="section reveal" id="season-offers" aria-label="عروض الموسم">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="eyebrow__line"></span><span>لفترة محدودة</span></div>
+          <h2 class="section-title">عروض <span class="accent">الموسم</span></h2>
+          <p class="section-lead">هيوميك وذوّابات بأسعار العرض، وقسّطها مع تابي أو تمارا.</p>
+        </div>
+      </div>
+      <div class="products-toolbar">
+        <input type="search" class="search-input" id="fertSearch" placeholder="ابحث: 20-20-20، هيوميك، فسفور…" aria-label="ابحث في الأسمدة" />
+        <span class="sync-status" id="syncStatus">جارٍ تحميل المنتجات…</span>
+      </div>
+      <div class="product-grid" id="fertGrid" aria-live="polite"></div>
+      <div class="more-row"><button type="button" class="btn btn--outline" id="fertMore" hidden>عرض المزيد</button></div>
+      <p class="note">الأسعار بالريال السعودي وقد تتغير حسب الكمية والتوفر. التقسيط حسب الحد المتاح لك في تابي أو تمارا.</p>
+    </div>
+  </section>
+
   <section class="kp-panels" id="showcase" data-kp-panels data-kp-active="1" aria-label="أبرز منتجاتنا">
     <div class="container">
       <div class="kp-panels__head">
@@ -733,6 +744,17 @@
         <a href="#fertilizers" class="btn btn--outline btn--sm">تسوّق كل المنتجات</a>
       </div>
       <div class="kp-row">
+        <a class="kp-panel" data-kp-panel href="#manuchar">
+          <img class="kp-panel__image" src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1200&q=80" alt="" width="720" height="600" />
+          <div class="kp-panel__shade"></div>
+          <div class="kp-panel__content">
+            <span class="kp-panel__tag">موزّع معتمد</span>
+            <span class="kp-panel__line" aria-hidden="true"></span>
+            <h3 class="kp-panel__title">أسمدة مانوشار أجرو</h3>
+            <p class="kp-panel__text">ماجنوم يوريا فوسفات و<bdi dir="ltr">MKP 0-52-34</bdi> وسلفات المغنيسيوم محلي ومستورد.</p>
+            <span class="kp-panel__cta">اطلب تسعيرة ←</span>
+          </div>
+        </a>
         <a class="kp-panel" data-kp-panel href="#raw-prices">
           <img class="kp-panel__image" src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80" alt="" width="720" height="600" />
           <div class="kp-panel__shade"></div>
@@ -744,7 +766,7 @@
             <span class="kp-panel__cta">اطلب تسعيرة اليوم ←</span>
           </div>
         </a>
-        <a class="kp-panel" data-kp-panel href="#fertilizers">
+        <a class="kp-panel" data-kp-panel href="#season-offers">
           <img class="kp-panel__image" src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1200&q=80" alt="" width="720" height="600" loading="lazy" />
           <div class="kp-panel__shade"></div>
           <div class="kp-panel__content">
@@ -753,28 +775,6 @@
             <h3 class="kp-panel__title">هيوميك وذوّابات بالتقسيط</h3>
             <p class="kp-panel__text">اجريماكس، جرين لاند، ليونارد، دلتافوس وبولي ميكس — قسّطها مع تابي أو تمارا.</p>
             <span class="kp-panel__cta">شوف العروض ←</span>
-          </div>
-        </a>
-        <a class="kp-panel" data-kp-panel href="#seeds">
-          <img class="kp-panel__image" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1200&q=80" alt="" width="720" height="600" loading="lazy" />
-          <div class="kp-panel__shade"></div>
-          <div class="kp-panel__content">
-            <span class="kp-panel__tag">الموسم الحالي</span>
-            <span class="kp-panel__line" aria-hidden="true"></span>
-            <h3 class="kp-panel__title">بذور الأعلاف الموسمية</h3>
-            <p class="kp-panel__text">راي جراس إيطالي، شوفان علفي، شعير وبرسيم — بذور عالية الإنبات، وحجز مسبق للمشاريع.</p>
-            <span class="kp-panel__cta">اطلب البذور ←</span>
-          </div>
-        </a>
-        <a class="kp-panel" data-kp-panel href="#equipment">
-          <img class="kp-panel__image" src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=1200&q=80" alt="" width="720" height="600" loading="lazy" />
-          <div class="kp-panel__shade"></div>
-          <div class="kp-panel__content">
-            <span class="kp-panel__tag">75 – 800 حصان</span>
-            <span class="kp-panel__line" aria-hidden="true"></span>
-            <h3 class="kp-panel__title">محركات المضخات وقطع الغيار</h3>
-            <p class="kp-panel__text">محركات عمودية للآبار التوربينية بمطابقة فنية لعمق البئر، وقطع غيار المحاور والآبار.</p>
-            <span class="kp-panel__cta">اطلب عرض فني ←</span>
           </div>
         </a>
         <a class="kp-panel" data-kp-panel href="#payment">
@@ -897,13 +897,6 @@
         <div class="raw-grid" id="rawGrid"></div>
       </div>
 
-      <div class="products-toolbar">
-        <input type="search" class="search-input" id="fertSearch" placeholder="ابحث: 20-20-20، هيوميك، فسفور…" aria-label="ابحث في الأسمدة" />
-        <span class="sync-status" id="syncStatus">جارٍ تحميل المنتجات…</span>
-      </div>
-      <div class="product-grid" id="fertGrid" aria-live="polite"></div>
-      <div class="more-row"><button type="button" class="btn btn--outline" id="fertMore" hidden>عرض المزيد</button></div>
-      <p class="note">الأسعار بالريال السعودي وقد تتغير حسب الكمية والتوفر. التقسيط حسب الحد المتاح لك في تابي أو تمارا.</p>
     </div>
   </section>
 
@@ -1114,7 +1107,7 @@
     </div>
     <div class="footer-bottom">
       <div class="container footer-bottom__inner">
-        <span>© <span id="year">2026</span> كيان الماهر الزراعية. جميع الحقوق محفوظة.</span>
+        <span>© <span id="year">2026</span> شركة كيان الماهر الزراعية. جميع الحقوق محفوظة. · السجل التجاري: <bdi dir="ltr">7035455778</bdi> · الرقم الضريبي: <bdi dir="ltr">314996994500003</bdi></span>
         <button type="button" class="back-to-top" id="backToTop">الرجوع لأعلى <span aria-hidden="true">↑</span></button>
       </div>
     </div>
@@ -1336,9 +1329,20 @@
           p.units.forEach((u) => { const o = el('option', '', u); o.value = u; unitSel.append(o); });
           body.append(unitSel);
         }
+        let orgSel = null;
+        if (p.origins && p.origins.length) {
+          orgSel = el('select', 'p-card__select'); orgSel.setAttribute('aria-label', `المنشأ — ${p.name}`);
+          p.origins.forEach((o) => { const op = el('option', '', o); op.value = o; orgSel.append(op); });
+          body.append(orgSel);
+        }
+        if (opts.soon) {
+          const n = el('a', 'btn btn--outline btn--sm btn--block', 'بلّغني عند التوفر'); n.target = '_blank'; n.rel = 'noopener';
+          n.href = waLink(`السلام عليكم، أبغى أعرف لما يتوفر:\n${p.name}`);
+          body.append(n); card.append(media, body); return card;
+        }
         const btn = el('button', 'btn btn--primary btn--sm btn--block add-btn', 'أضف للطلب'); btn.type = 'button';
         btn.addEventListener('click', () => {
-          addToCart({ id: p.id, name: p.name, unit: unitSel ? unitSel.value : (p.units?.[0] || p.unit || ''), price: p.price, image: p.image, icon: p.image ? '' : (p.icon || 'seed') });
+          addToCart({ id: orgSel ? `${p.id}-${orgSel.value}` : p.id, name: orgSel ? `${p.name} (${orgSel.value})` : p.name, unit: unitSel ? unitSel.value : (p.units?.[0] || p.unit || ''), price: p.price, image: p.image, icon: p.image ? '' : (p.icon || 'seed') });
           btn.classList.add('is-added'); btn.textContent = '✓ أُضيف — أضف مرة ثانية'; setTimeout(() => { btn.classList.remove('is-added'); btn.textContent = 'أضف للطلب'; }, 1800);
         });
         body.append(btn);
@@ -1369,15 +1373,8 @@
         $(gridId).append(c);
       };
       RAW.forEach((r) => rawCard(r, '#rawGrid'));
-      MANUCHAR.forEach((r) => rawCard(r, '#manucharGrid'));
-      MANUCHAR_SOON.forEach((r) => {
-        const c = el('article', 'raw-card raw-card--soon');
-        const top = el('div', 'raw-card__brand', r.brand); top.append(el('span', 'soon-pill', 'قريباً'));
-        c.append(top, el('h4', 'raw-card__name', r.name), el('div', 'raw-card__spec', r.spec));
-        const n = el('a', 'btn btn--outline btn--sm', 'بلّغني عند التوفر'); n.target = '_blank'; n.rel = 'noopener';
-        n.href = waLink(`السلام عليكم، أبغى أعرف لما يتوفر:\n${r.name} (${r.brand})`);
-        c.append(n); $('#manucharSoonGrid').append(c);
-      });
+      MANUCHAR.forEach((r) => $('#manucharGrid').append(productCard({ id: r.id, name: r.name, meta: r.brand, units: r.units, origins: r.origins, image: r.image || '', icon: 'gear' }, { askText: 'السعر حسب الكمية والعبوة' })));
+      MANUCHAR_SOON.forEach((r) => $('#manucharGrid').append(productCard({ id: r.id, name: r.name, meta: r.brand, image: r.image || '', icon: 'gear', badge: 'قريباً' }, { askText: 'قريباً', soon: true })));
 
       SEEDS.forEach((s) => $('#seedGrid').append(productCard({ ...s, icon: 'seed' }, { askText: 'السعر حسب الكمية والموسم' })));
       EQUIP.forEach((e, i) => $('#equipGrid').append(productCard({ ...e, icon: i === 0 ? 'motor' : 'gear' }, { askText: 'عرض فني وسعر حسب المواصفات' })));
